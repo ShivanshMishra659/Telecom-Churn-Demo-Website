@@ -1,0 +1,30 @@
+# Raw third-party datasets (large ~46 MB; keep local only)
+data/*.csv
+
+# Node / frontend dependencies & build outputs
+node_modules/
+web/node_modules/
+web/dist/
+*.tsbuildinfo
+
+# Python environments & caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Environment files & local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log

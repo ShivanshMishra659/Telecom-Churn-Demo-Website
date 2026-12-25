@@ -1,0 +1,573 @@
+{
+  "modelName": "HistGradientBoosting",
+  "rocAuc": 0.6929,
+  "p0": 0.495625,
+  "piRealDefault": 0.015,
+  "arpuCut": 53.99,
+  "riskCut": 0.631121521250787,
+  "decileEdges": [
+    0.0699631691252927,
+    0.2765419799067322,
+    0.3545832069203646,
+    0.4143367815912925,
+    0.4613994269374591,
+    0.503924664716733,
+    0.5434040502256828,
+    0.5848965366362295,
+    0.631121521250787,
+    0.6920515910284675,
+    0.9437284684160173
+  ],
+  "numCols": [
+    "rev_Mean",
+    "mou_Mean",
+    "totmrc_Mean",
+    "da_Mean",
+    "ovrmou_Mean",
+    "ovrrev_Mean",
+    "vceovr_Mean",
+    "datovr_Mean",
+    "roam_Mean",
+    "change_mou",
+    "change_rev",
+    "drop_vce_Mean",
+    "drop_dat_Mean",
+    "blck_vce_Mean",
+    "blck_dat_Mean",
+    "unan_vce_Mean",
+    "unan_dat_Mean",
+    "plcd_vce_Mean",
+    "plcd_dat_Mean",
+    "recv_vce_Mean",
+    "recv_sms_Mean",
+    "comp_vce_Mean",
+    "comp_dat_Mean",
+    "custcare_Mean",
+    "ccrndmou_Mean",
+    "cc_mou_Mean",
+    "inonemin_Mean",
+    "threeway_Mean",
+    "mou_cvce_Mean",
+    "mou_cdat_Mean",
+    "mou_rvce_Mean",
+    "owylis_vce_Mean",
+    "mouowylisv_Mean",
+    "iwylis_vce_Mean",
+    "mouiwylisv_Mean",
+    "peak_vce_Mean",
+    "peak_dat_Mean",
+    "mou_peav_Mean",
+    "mou_pead_Mean",
+    "opk_vce_Mean",
+    "opk_dat_Mean",
+    "mou_opkv_Mean",
+    "mou_opkd_Mean",
+    "drop_blk_Mean",
+    "attempt_Mean",
+    "complete_Mean",
+    "callfwdv_Mean",
+    "callwait_Mean",
+    "months",
+    "uniqsubs",
+    "actvsubs",
+    "totcalls",
+    "totmou",
+    "totrev",
+    "adjrev",
+    "adjmou",
+    "adjqty",
+    "avgrev",
+    "avgmou",
+    "avgqty",
+    "avg3mou",
+    "avg3qty",
+    "avg3rev",
+    "avg6mou",
+    "avg6qty",
+    "avg6rev",
+    "hnd_price",
+    "phones",
+    "models",
+    "truck",
+    "rv",
+    "lor",
+    "adults",
+    "income",
+    "numbcars",
+    "forgntvl",
+    "eqpdays",
+    "has_neg_billing",
+    "demo_missing_cnt",
+    "overage_rev_share",
+    "overage_mou_share",
+    "rev_per_mou",
+    "drop_block_rate",
+    "completion_rate",
+    "custcare_intensity",
+    "inactive_hh_lines",
+    "has_inactive_hh_line",
+    "eqp_tenure_ratio",
+    "rev_trend_3v6",
+    "mou_trend_3v6",
+    "log_rev_Mean",
+    "log_mou_Mean"
+  ],
+  "catCols": [
+    "new_cell",
+    "crclscod",
+    "asl_flag",
+    "prizm_social_one",
+    "area",
+    "dualband",
+    "refurb_new",
+    "hnd_webcap",
+    "ownrent",
+    "dwlltype",
+    "marital",
+    "infobase",
+    "HHstatin",
+    "dwllsize",
+    "ethnic",
+    "kid0_2",
+    "kid3_5",
+    "kid6_10",
+    "kid11_15",
+    "kid16_17",
+    "creditcd"
+  ],
+  "featureOrder": [
+    "rev_Mean",
+    "mou_Mean",
+    "totmrc_Mean",
+    "da_Mean",
+    "ovrmou_Mean",
+    "ovrrev_Mean",
+    "vceovr_Mean",
+    "datovr_Mean",
+    "roam_Mean",
+    "change_mou",
+    "change_rev",
+    "drop_vce_Mean",
+    "drop_dat_Mean",
+    "blck_vce_Mean",
+    "blck_dat_Mean",
+    "unan_vce_Mean",
+    "unan_dat_Mean",
+    "plcd_vce_Mean",
+    "plcd_dat_Mean",
+    "recv_vce_Mean",
+    "recv_sms_Mean",
+    "comp_vce_Mean",
+    "comp_dat_Mean",
+    "custcare_Mean",
+    "ccrndmou_Mean",
+    "cc_mou_Mean",
+    "inonemin_Mean",
+    "threeway_Mean",
+    "mou_cvce_Mean",
+    "mou_cdat_Mean",
+    "mou_rvce_Mean",
+    "owylis_vce_Mean",
+    "mouowylisv_Mean",
+    "iwylis_vce_Mean",
+    "mouiwylisv_Mean",
+    "peak_vce_Mean",
+    "peak_dat_Mean",
+    "mou_peav_Mean",
+    "mou_pead_Mean",
+    "opk_vce_Mean",
+    "opk_dat_Mean",
+    "mou_opkv_Mean",
+    "mou_opkd_Mean",
+    "drop_blk_Mean",
+    "attempt_Mean",
+    "complete_Mean",
+    "callfwdv_Mean",
+    "callwait_Mean",
+    "months",
+    "uniqsubs",
+    "actvsubs",
+    "totcalls",
+    "totmou",
+    "totrev",
+    "adjrev",
+    "adjmou",
+    "adjqty",
+    "avgrev",
+    "avgmou",
+    "avgqty",
+    "avg3mou",
+    "avg3qty",
+    "avg3rev",
+    "avg6mou",
+    "avg6qty",
+    "avg6rev",
+    "hnd_price",
+    "phones",
+    "models",
+    "truck",
+    "rv",
+    "lor",
+    "adults",
+    "income",
+    "numbcars",
+    "forgntvl",
+    "eqpdays",
+    "has_neg_billing",
+    "demo_missing_cnt",
+    "overage_rev_share",
+    "overage_mou_share",
+    "rev_per_mou",
+    "drop_block_rate",
+    "completion_rate",
+    "custcare_intensity",
+    "inactive_hh_lines",
+    "has_inactive_hh_line",
+    "eqp_tenure_ratio",
+    "rev_trend_3v6",
+    "mou_trend_3v6",
+    "log_rev_Mean",
+    "log_mou_Mean",
+    "new_cell",
+    "crclscod",
+    "asl_flag",
+    "prizm_social_one",
+    "area",
+    "dualband",
+    "refurb_new",
+    "hnd_webcap",
+    "ownrent",
+    "dwlltype",
+    "marital",
+    "infobase",
+    "HHstatin",
+    "dwllsize",
+    "ethnic",
+    "kid0_2",
+    "kid3_5",
+    "kid6_10",
+    "kid11_15",
+    "kid16_17",
+    "creditcd"
+  ],
+  "numMedians": {
+    "rev_Mean": 48.2575,
+    "mou_Mean": 356.25,
+    "totmrc_Mean": 44.99,
+    "da_Mean": 0.2475,
+    "ovrmou_Mean": 2.75,
+    "ovrrev_Mean": 1.0,
+    "vceovr_Mean": 0.7,
+    "datovr_Mean": 0.0,
+    "roam_Mean": 0.0,
+    "change_mou": -6.5,
+    "change_rev": -0.315,
+    "drop_vce_Mean": 3.0,
+    "drop_dat_Mean": 0.0,
+    "blck_vce_Mean": 1.0,
+    "blck_dat_Mean": 0.0,
+    "unan_vce_Mean": 15.66666667,
+    "unan_dat_Mean": 0.0,
+    "plcd_vce_Mean": 100.3333333,
+    "plcd_dat_Mean": 0.0,
+    "recv_vce_Mean": 26.66666667,
+    "recv_sms_Mean": 0.0,
+    "comp_vce_Mean": 75.66666667,
+    "comp_dat_Mean": 0.0,
+    "custcare_Mean": 0.0,
+    "ccrndmou_Mean": 0.0,
+    "cc_mou_Mean": 0.0,
+    "inonemin_Mean": 12.33333333,
+    "threeway_Mean": 0.0,
+    "mou_cvce_Mean": 146.51,
+    "mou_cdat_Mean": 0.0,
+    "mou_rvce_Mean": 50.03833333,
+    "owylis_vce_Mean": 13.0,
+    "mouowylisv_Mean": 12.004999999999999,
+    "iwylis_vce_Mean": 2.0,
+    "mouiwylisv_Mean": 3.186666667,
+    "peak_vce_Mean": 60.33333333,
+    "peak_dat_Mean": 0.0,
+    "mou_peav_Mean": 115.5766667,
+    "mou_pead_Mean": 0.0,
+    "opk_vce_Mean": 34.33333333,
+    "opk_dat_Mean": 0.0,
+    "mou_opkv_Mean": 75.601666665,
+    "mou_opkd_Mean": 0.0,
+    "drop_blk_Mean": 5.333333333,
+    "attempt_Mean": 100.6666667,
+    "complete_Mean": 76.0,
+    "callfwdv_Mean": 0.0,
+    "callwait_Mean": 0.333333333,
+    "months": 16.0,
+    "uniqsubs": 1.0,
+    "actvsubs": 1.0,
+    "totcalls": 1822.0,
+    "totmou": 5194.5,
+    "totrev": 804.585,
+    "adjrev": 738.285,
+    "adjmou": 5107.5,
+    "adjqty": 1789.0,
+    "avgrev": 49.92,
+    "avgmou": 360.125,
+    "avgqty": 127.42500000000001,
+    "avg3mou": 358.0,
+    "avg3qty": 125.0,
+    "avg3rev": 48.0,
+    "avg6mou": 364.0,
+    "avg6qty": 127.0,
+    "avg6rev": 50.0,
+    "hnd_price": 99.98999023,
+    "phones": 1.0,
+    "models": 1.0,
+    "truck": 0.0,
+    "rv": 0.0,
+    "lor": 5.0,
+    "adults": 2.0,
+    "income": 6.0,
+    "numbcars": 1.0,
+    "forgntvl": 0.0,
+    "eqpdays": 342.0,
+    "has_neg_billing": 0.0,
+    "demo_missing_cnt": 1.0,
+    "overage_rev_share": 0.024656536927333585,
+    "overage_mou_share": 0.007956900178989035,
+    "rev_per_mou": 0.13838167909396282,
+    "drop_block_rate": 0.050660792964903265,
+    "completion_rate": 0.7573696146258504,
+    "custcare_intensity": 0.0,
+    "inactive_hh_lines": 0.0,
+    "has_inactive_hh_line": 0.0,
+    "eqp_tenure_ratio": 0.9515977443609024,
+    "rev_trend_3v6": 0.0,
+    "mou_trend_3v6": 0.0025630077295320675,
+    "log_rev_Mean": 3.8970616402879856,
+    "log_mou_Mean": 5.873525249243295
+  },
+  "catModes": {
+    "new_cell": "U",
+    "crclscod": "AA",
+    "asl_flag": "N",
+    "prizm_social_one": "S",
+    "area": "NEW YORK CITY AREA",
+    "dualband": "Y",
+    "refurb_new": "N",
+    "hnd_webcap": "WCMB",
+    "ownrent": "O",
+    "dwlltype": "S",
+    "marital": "U",
+    "infobase": "M",
+    "HHstatin": "C",
+    "dwllsize": "A",
+    "ethnic": "N",
+    "kid0_2": "U",
+    "kid3_5": "U",
+    "kid6_10": "U",
+    "kid11_15": "U",
+    "kid16_17": "U",
+    "creditcd": "Y"
+  },
+  "featureLevers": {
+    "eqpdays": {
+      "label": "Handset Age (days)",
+      "lever": "Trigger early trade-in / device upgrade offer before 12\u201318m fatigue."
+    },
+    "months": {
+      "label": "Account Tenure (months)",
+      "lever": "Tailor loyalty perks around high-risk tenure transition windows."
+    },
+    "mou_Mean": {
+      "label": "Monthly Minutes (MOU)",
+      "lever": "Detect silent disengagement and deploy usage-drop care."
+    },
+    "change_mou": {
+      "label": "MoM Usage Change",
+      "lever": "Flag sudden usage drops with proactive check-in SMS/calls."
+    },
+    "change_rev": {
+      "label": "MoM Revenue Change",
+      "lever": "Audit sudden billing spikes or plan downgrades in real time."
+    },
+    "totmrc_Mean": {
+      "label": "Monthly Recurring Charge",
+      "lever": "Review base plan competitiveness against market tiers."
+    },
+    "rev_Mean": {
+      "label": "Monthly ARPU ($)",
+      "lever": "Prioritize high-value accounts in the retention budget."
+    },
+    "ovrrev_Mean": {
+      "label": "Overage Fee ($/mo)",
+      "lever": "Proactively right-size plans to eliminate bill shock."
+    },
+    "overage_rev_share": {
+      "label": "Overage Revenue Share",
+      "lever": "Offer unlimited/larger bucket + Spending Limit safety net."
+    },
+    "overage_mou_share": {
+      "label": "Overage Minutes Share",
+      "lever": "Move heavy overage callers to flat-rate voice bundles."
+    },
+    "rev_per_mou": {
+      "label": "Effective $/MOU",
+      "lever": "Spot overpaying low-usage accounts before competitors do."
+    },
+    "drop_vce_Mean": {
+      "label": "Dropped Voice Calls",
+      "lever": "Route chronic drop zones to network ops & offer credit."
+    },
+    "drop_block_rate": {
+      "label": "Drop/Block Rate",
+      "lever": "Pair service recovery credits with Wi-Fi calling setup."
+    },
+    "completion_rate": {
+      "label": "Call Completion Rate",
+      "lever": "Monitor RF quality degradation per market area."
+    },
+    "custcare_Mean": {
+      "label": "Care Call Frequency",
+      "lever": "Trigger supervisor callback after repeat support tickets."
+    },
+    "custcare_intensity": {
+      "label": "Care Intensity",
+      "lever": "Escalate high-friction accounts to specialist save desk."
+    },
+    "asl_flag": {
+      "label": "Account Spending Limit",
+      "lever": "Promote opt-in ASL guardrail (-10.0 pp churn reduction)."
+    },
+    "has_inactive_hh_line": {
+      "label": "Inactive HH Line",
+      "lever": "Deploy household bundle win-back before contagion spreads."
+    },
+    "inactive_hh_lines": {
+      "label": "Lost HH Lines Count",
+      "lever": "Offer multi-line retention discount tied to active seats."
+    },
+    "eqp_tenure_ratio": {
+      "label": "Device/Tenure Ratio",
+      "lever": "Identify aging handsets outliving customer contracts."
+    },
+    "rev_trend_3v6": {
+      "label": "3m vs 6m Rev Trend",
+      "lever": "Detect eroding spend trajectory two billing cycles early."
+    },
+    "mou_trend_3v6": {
+      "label": "3m vs 6m MOU Trend",
+      "lever": "Prioritize accounts with >20% 3-month usage decline."
+    },
+    "avg3mou": {
+      "label": "3-Mo Avg MOU",
+      "lever": "Capture short-term engagement baseline vs historical norm."
+    },
+    "avg6mou": {
+      "label": "6-Mo Avg MOU",
+      "lever": "Anchor medium-term usage trend for drop detection."
+    },
+    "avg3rev": {
+      "label": "3-Mo Avg Revenue",
+      "lever": "Identify recent billing drift prior to churn decision."
+    },
+    "avg6rev": {
+      "label": "6-Mo Avg Revenue",
+      "lever": "Track structural ARPU stability across half-year window."
+    },
+    "hnd_price": {
+      "label": "Handset Price ($)",
+      "lever": "Segment subsidy budget by premium vs value device tier."
+    },
+    "uniqsubs": {
+      "label": "Household Line Count",
+      "lever": "Flag high-value family accounts for bundled protection."
+    },
+    "actvsubs": {
+      "label": "Active HH Lines",
+      "lever": "Preserve multi-line lock-in via shared data incentives."
+    },
+    "refurb_new": {
+      "label": "Refurb vs New Device",
+      "lever": "Track reliability churn on refurbished handset cohorts."
+    },
+    "demo_missing_cnt": {
+      "label": "Profile Missingness",
+      "lever": "Treat thin InfoBase records as higher-uncertainty risk."
+    },
+    "log_mou_Mean": {
+      "label": "Log Usage (MOU)",
+      "lever": "Stabilized usage signal separating low vs heavy callers."
+    },
+    "log_rev_Mean": {
+      "label": "Log Revenue ($)",
+      "lever": "Stabilized ARPU signal for bill sensitivity calibration."
+    },
+    "lor": {
+      "label": "Length of Residence",
+      "lever": "Demographic stability proxy for household retention."
+    },
+    "income": {
+      "label": "Household Income",
+      "lever": "Align offer framing (value plan vs flagship upgrade)."
+    },
+    "models": {
+      "label": "Device Model Count",
+      "lever": "Monitor multi-swap accounts for unresolved hardware issues."
+    },
+    "phones": {
+      "label": "Total Handsets Used",
+      "lever": "Detect frequent device churners needing upgrade care."
+    },
+    "peak_vce_Mean": {
+      "label": "Peak Voice Calls",
+      "lever": "Identify business-hour users sensitive to coverage gaps."
+    },
+    "opk_vce_Mean": {
+      "label": "Off-Peak Voice Calls",
+      "lever": "Segment personal/evening callers for promo bundles."
+    },
+    "mou_cvce_Mean": {
+      "label": "Completed Voice MOU",
+      "lever": "Measure core voice utility anchoring subscriber stickiness."
+    },
+    "mou_rvce_Mean": {
+      "label": "Received Voice MOU",
+      "lever": "Proxy incoming network/social ties reducing defection."
+    },
+    "inonemin_Mean": {
+      "label": "In-Network Minutes",
+      "lever": "Leverage community calling effects in family plans."
+    },
+    "totcalls": {
+      "label": "Lifetime Calls",
+      "lever": "Distinguish veteran loyalists from low-habit accounts."
+    },
+    "totmou": {
+      "label": "Lifetime Minutes",
+      "lever": "Weight long-term engagement in retention prioritization."
+    },
+    "totrev": {
+      "label": "Lifetime Revenue",
+      "lever": "Highlight total relationship value on save-desk screen."
+    },
+    "adjrev": {
+      "label": "Adjusted Lifetime Rev",
+      "lever": "Track net billed revenue excluding credits/adjustments."
+    },
+    "adjqty": {
+      "label": "Adjusted Lifetime Calls",
+      "lever": "Normalized call volume for long-tenured accounts."
+    },
+    "avgrev": {
+      "label": "Avg Lifetime ARPU",
+      "lever": "Compare current bill against lifetime spend anchor."
+    },
+    "avgmou": {
+      "label": "Avg Lifetime MOU",
+      "lever": "Spot structural usage decline from long-run average."
+    },
+    "avgqty": {
+      "label": "Avg Lifetime Calls",
+      "lever": "Detect gradual disengagement in calling frequency."
+    }
+  },
+  "hasShap": true
+}

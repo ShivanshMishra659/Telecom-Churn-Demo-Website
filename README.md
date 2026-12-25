@@ -1,4 +1,5 @@
 # Telecom Churn Prediction & Retention Targeting — Demo Website
+# [Live link][https://churnlytics-web.onrender.com/]
 
 Interactive analytics web application for the **GCI World 2026** final assignment: churn prediction, exact machine-precision SHAP explainability, Saerens (2002) prior-odds recalibration, 4 mutually exclusive retention playbooks, and scenario-based CFO ROI modeling on **100,000 telecom accounts**.
 
